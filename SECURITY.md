@@ -1,5 +1,5 @@
 
-![Texto descriptivo](dcdcdc.png)
+![Texto descriptivo](dcdcdc.jpg)
 
 # Política de seguridad
 
