@@ -5,3 +5,4 @@ Repositorio preparado para el desarrollo de refaciones para automoviles etc. per
 
 ## Estado
 El repositorio actualmente contiene la documentación inicial. taller de personalizacion automotriz consulte informacion en paguina con gusto lo antenderemos DC lab.
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
